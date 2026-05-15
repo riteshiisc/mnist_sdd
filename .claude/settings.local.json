@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile src/data.py src/model.py src/train.py src/infer.py src/tune.py main.py)",
+      "Bash(python3 -m py_compile src/data.py src/model.py src/train.py src/infer.py src/tune.py main.py)",
+      "Bash(python3 -m venv .venv)",
+      "Bash(.venv/bin/pip install *)",
+      "Bash(.venv/bin/python *)",
+      "Bash(.venv/bin/pytest *)",
+      "Bash(.venv/bin/python3 *)"
+    ]
+  }
+}
